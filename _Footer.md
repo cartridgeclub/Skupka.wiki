@@ -1,1 +1,1 @@
-[Продать картриджи Hewlett Packard](https://www.cartridgeclub.net/hp) | [Продать картриджи Xerox](https://www.cartridgeclub.net/xerox) | Продать картриджи Canon | [Продать картриджи Brother](https://www.cartridgeclub.net/brother)
+[Продать картриджи Hewlett Packard](https://www.cartridgeclub.net/hp) | [Продать картриджи Xerox](https://www.cartridgeclub.net/xerox) | [Продать картриджи Canon](https://www.cartridgeclub.net/canon) | [Продать картриджи Brother](https://www.cartridgeclub.net/brother)
